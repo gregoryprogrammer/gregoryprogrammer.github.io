@@ -5,7 +5,7 @@ date: 2012-05-01
 categories: game
 tag: game
 image: screens/bloody_blocks-screen_01.png
-playlink: /games/bloody-blocks
+playlink: https://gregoryprogrammer.itch.io/bloody-blocks
 ---
 
 Some kind of tetris-clone-like game created in Flash technology.
